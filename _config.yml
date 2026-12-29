@@ -1,0 +1,5 @@
+# Temporary Pages pause. Revert this commit to restore the static site.
+exclude:
+  - index.html
+  - privacy
+  - README.md
